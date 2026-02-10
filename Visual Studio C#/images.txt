@@ -1,4 +1,4 @@
-Toolbox.png
-Properties.png
-Listbox.png
-Form_label_textbox_button.png
+Toolbox.png | Toolbox voor slepen van componenten zoals Label Textbox Button
+Properties.png | Properties Window
+Listbox.png | Listbox
+Form_label_textbox_button.png | Label Textbox en Button
